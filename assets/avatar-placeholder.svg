@@ -1,0 +1,22 @@
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="text" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="300" r="270" fill="none" stroke="url(#ring)" stroke-width="3" stroke-dasharray="8 10" opacity="0.5"/>
+  <circle cx="300" cy="230" r="90" fill="none" stroke="#38BDF8" stroke-width="4" opacity="0.6"/>
+  <path d="M 150 480 Q 300 340 450 480 L 450 520 L 150 520 Z" fill="#1E293B" opacity="0.8"/>
+  <text x="300" y="245" font-family="Poppins, sans-serif" font-size="64" font-weight="600" fill="url(#text)" text-anchor="middle">GSY</text>
+  <text x="300" y="560" font-family="Inter, sans-serif" font-size="18" fill="#64748B" text-anchor="middle" letter-spacing="2">ADD YOUR PHOTO HERE</text>
+</svg>
